@@ -21,6 +21,7 @@ endpoints:
           "openai/gpt-6-luna-pro",
           "openai/gpt-6.2-astra-pro",
           "openai/gpt-6.2-sol-pro",
+          "google/gemini-4-argon",
           "google/gemini-3.8-flash",
           "x-ai/grok-4.7"
         ]
