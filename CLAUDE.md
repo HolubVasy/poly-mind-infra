@@ -291,7 +291,7 @@ Manual run: Actions -> Balance -> Run workflow (dry run by default).
 
 ## Server facts
 
-- Host `145.63.130.166`, Zomro "Optimal AMD", Germany, Ubuntu 22.04. The box
+- Host `5.189.144.237`, Zomro "Optimal AMD", Germany, Ubuntu 22.04. The box
   must stay in Europe: the mother's route from Belarus to Germany is the good one.
 - Containers: `LibreChat` (stable `librechat:v0.8.7`, pinned by digest in the
   override; until 2026-09-23 a February `librechat-dev` build, pinned because
@@ -468,3 +468,11 @@ A PR that changes `claude-review.yml` is reviewed by its own new version
 #45 and #47). Its description still lists what was checked by hand. The
 monthly model-check PR is opened with `GITHUB_TOKEN`, which starts no
 workflows, so it gets no checks and no review - the owner reads that one.
+
+**December 2026 refresh (2026-12-22), owner's call, no bench run.** Fable 5.1 to
+5.2, Opus 5.5 to 5.6, GPT-6 Astra Pro to GPT-6.2 Astra Pro, GPT-6 Sol Pro to
+GPT-6.2 Sol Pro, without the judge (the owner's exception, as with Argon: an
+unmeasured model may go in and leaves if a later run shows it worse). The Fable
+`max_context` was measured on 5.1 and stays. The same change moves the deploy to
+the Contabo host 5.189.144.237 (the old Zomro host is gone since October, which
+is why #59 never reached the server).

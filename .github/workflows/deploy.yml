@@ -47,4 +47,4 @@ jobs:
           cp .github/known_hosts ~/.ssh/known_hosts
           cmd=apply
           if [ "$DRY_RUN" = "true" ]; then cmd=dry-run; fi
-          ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes root@145.63.130.166 "$cmd"
+          ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes root@5.189.144.237 "$cmd"
